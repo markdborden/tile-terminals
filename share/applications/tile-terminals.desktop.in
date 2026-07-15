@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Tile Terminals
+Comment=Evenly tile all terminal windows across the largest monitor
+Exec=@EXEC@
+Icon=@ICON@
+Terminal=false
+Categories=Utility;
+Keywords=tile;terminal;window;grid;layout;

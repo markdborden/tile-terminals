@@ -1,0 +1,10 @@
+# local scratch / screenshots you don't want to commit
+*.local
+*.log
+demo.png.tmp
+
+# editor / OS cruft
+*~
+.DS_Store
+.idea/
+.vscode/
