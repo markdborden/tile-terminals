@@ -7,8 +7,6 @@ monitor. Trigger it from a panel button or with `Super+T`.
 Built and tested on X11 + Cinnamon (Muffin), but the approach is generic to any
 EWMH-compliant window manager.
 
-![4x3 grid of terminals on the wide monitor](demo.png) <!-- add your own screenshot -->
-
 ---
 
 ## Quick start
