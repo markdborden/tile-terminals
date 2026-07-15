@@ -14,7 +14,7 @@ EWMH-compliant window manager.
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/tile-terminals.git
+git clone https://github.com/markdborden/tile-terminals.git
 cd tile-terminals
 ./install.sh            # installs the script, icon, and menu launcher
 ./install.sh --keybind  # (optional) also bind Super+T on Cinnamon
